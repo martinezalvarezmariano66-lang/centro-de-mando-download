@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Centro de Mando · Descargar</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;600;700&family=IBM+Plex+Mono:wght@400&display=swap" rel="stylesheet">
+<style>
+  :root { --bg:#F4F5F7; --surface:#fff; --ink:#15171A; --ink-2:#3B4047; --muted:#5B6168; --border:#E3E5E8; --amber:#E8B04B; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font-family:'Inter Tight',system-ui,sans-serif; }
+  main { max-width:880px; margin:0 auto; padding:48px 16px 64px; display:flex; flex-direction:column; gap:20px; }
+  .k { font:12px 'IBM Plex Mono',monospace; letter-spacing:.12em; text-transform:uppercase; color:var(--muted); margin:0; }
+  h1 { font-size:clamp(30px,6vw,46px); line-height:1.05; letter-spacing:-.02em; margin:6px 0 0; }
+  .foco { background:var(--ink); color:#fff; border-radius:16px; padding:28px; display:flex; flex-direction:column; gap:14px; }
+  .foco h2 { margin:0; font-size:26px; letter-spacing:-.01em; }
+  .foco p { margin:0; color:rgba(255,255,255,.75); line-height:1.5; }
+  .tag { align-self:flex-start; background:var(--amber); color:var(--ink); font-size:11px; font-weight:600; text-transform:uppercase; letter-spacing:.08em; border-radius:4px; padding:2px 6px; }
+  .btn { display:inline-flex; align-items:center; min-height:48px; padding:0 22px; border-radius:10px; background:#fff; color:var(--ink); font-weight:600; text-decoration:none; font-size:16px; }
+  .btn.borde { background:transparent; color:#fff; border:1px solid #3B4047; }
+  .fila { display:flex; flex-wrap:wrap; gap:10px; }
+  .grid { display:grid; gap:16px; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); }
+  .card { background:var(--surface); border:1px solid var(--border); border-radius:16px; padding:22px; display:flex; flex-direction:column; gap:10px; }
+  .card h3 { margin:0; font-size:17px; }
+  .card p, .card li { margin:0; color:var(--ink-2); font-size:15px; line-height:1.5; }
+  .card ol { margin:0; padding-left:20px; display:flex; flex-direction:column; gap:6px; }
+  .card a { color:var(--ink); font-weight:600; }
+  .chico { font-size:13px; color:var(--muted); }
+</style>
+</head>
+<body>
+<main>
+  <div>
+    <p class="k" id="version">Centro de Mando</p>
+    <h1>Tu día, tus pendientes y tus apps. En la compu y en el celular.</h1>
+  </div>
+
+  <section class="foco" aria-labelledby="h-dl">
+    <span class="tag" id="detectado">Descargar</span>
+    <h2 id="h-dl">Instalá la app en esta computadora</h2>
+    <p id="explica">Se actualiza sola: cuando hay una versión nueva te pregunta y se reinstala en un minuto.</p>
+    <div class="fila" id="botones">
+      <a class="btn" id="principal" href="https://github.com/martinezalvarezmariano66-lang/centro-de-mando-download/releases/latest">Descargar</a>
+      <a class="btn borde" id="secundario" href="https://github.com/martinezalvarezmariano66-lang/centro-de-mando-download/releases/latest">Otras versiones</a>
+    </div>
+  </section>
+
+  <div class="grid">
+    <section class="card">
+      <h3>Mac</h3>
+      <ol>
+        <li>Abrí el <strong>.dmg</strong> y arrastrá Centro de Mando a Aplicaciones.</li>
+        <li>La primera vez: clic derecho sobre la app → <strong>Abrir</strong> → Abrir (la app no está firmada por Apple).</li>
+        <li>Entrá con Google: se abre tu navegador, elegís la cuenta y volvés solo a la app.</li>
+      </ol>
+      <p class="chico">Mac con chip M1/M2/M3/M4 (desde fines de 2020): <a id="mac-arm" href="#">Apple Silicon</a>. Mac más vieja con Intel: <a id="mac-x64" href="#">Intel</a>.</p>
+    </section>
+    <section class="card">
+      <h3>Windows</h3>
+      <ol>
+        <li>Abrí el instalador <strong>.exe</strong>.</li>
+        <li>Si aparece "Windows protegió su PC": <strong>Más información</strong> → <strong>Ejecutar de todas formas</strong>.</li>
+        <li>Queda en el escritorio y en el menú Inicio.</li>
+      </ol>
+      <p class="chico"><a id="win" href="#">Descargar para Windows</a></p>
+    </section>
+    <section class="card">
+      <h3>iPhone</h3>
+      <ol>
+        <li>Abrí <a href="https://centro-de-mando-delta-azure.vercel.app">centro-de-mando-delta-azure.vercel.app</a> en <strong>Safari</strong>.</li>
+        <li>Compartir → <strong>Agregar a pantalla de inicio</strong>.</li>
+        <li>Abrila desde el ícono y en Ajustes activá los avisos.</li>
+      </ol>
+    </section>
+    <section class="card">
+      <h3>Android</h3>
+      <ol>
+        <li>Abrí <a href="https://centro-de-mando-delta-azure.vercel.app">el link</a> en <strong>Chrome</strong>.</li>
+        <li>Menú ⋮ → <strong>Instalar app</strong>.</li>
+      </ol>
+    </section>
+  </div>
+  <p class="chico">En la compu: ⌘/Ctrl + Shift + Espacio anota un pendiente desde cualquier lado. Al cerrar la ventana sigue en la barra de menú para avisarte.</p>
+</main>
+<script>
+  const ua = navigator.userAgent
+  const esMac = /Macintosh/.test(ua), esWin = /Windows/.test(ua), esIphone = /iPhone|iPad/.test(ua), esAndroid = /Android/.test(ua)
+  const $ = (id) => document.getElementById(id)
+  if (esIphone || esAndroid) {
+    $('detectado').textContent = esIphone ? 'iPhone' : 'Android'
+    $('h-dl').textContent = 'Instalala en tu celular'
+    $('explica').textContent = esIphone ? 'Abrí el link en Safari → Compartir → Agregar a pantalla de inicio. Queda como app, con avisos.' : 'Abrí el link en Chrome → menú ⋮ → Instalar app.'
+    $('principal').textContent = 'Abrir Centro de Mando'
+    $('principal').href = 'https://centro-de-mando-delta-azure.vercel.app'
+    $('secundario').remove()
+  }
+  fetch('https://api.github.com/repos/martinezalvarezmariano66-lang/centro-de-mando-download/releases/latest')
+    .then((r) => r.json())
+    .then((rel) => {
+      const a = rel.assets || []
+      const find = (fn) => a.find(fn)
+      const arm = find((x) => /arm64-mac\.dmg$/.test(x.name)), x64 = find((x) => /x64-mac\.dmg$/.test(x.name)), win = find((x) => /setup\.exe$/.test(x.name))
+      if (rel.tag_name) $('version').textContent = `Centro de Mando · versión ${rel.tag_name.replace(/^v/, '')}`
+      if (arm) $('mac-arm').href = arm.browser_download_url
+      if (x64) $('mac-x64').href = x64.browser_download_url
+      if (win) $('win').href = win.browser_download_url
+      if (esIphone || esAndroid) return
+      if (esMac && arm) {
+        $('detectado').textContent = 'Mac'
+        $('principal').textContent = 'Descargar para Mac (Apple Silicon)'; $('principal').href = arm.browser_download_url
+        if (x64) { $('secundario').textContent = 'Mac con Intel'; $('secundario').href = x64.browser_download_url }
+      } else if (esWin && win) {
+        $('detectado').textContent = 'Windows'
+        $('principal').textContent = 'Descargar para Windows'; $('principal').href = win.browser_download_url
+        if (arm) { $('secundario').textContent = 'Versión para Mac'; $('secundario').href = arm.browser_download_url }
+      }
+    })
+    .catch(() => {})
+</script>
+</body>
+</html>
